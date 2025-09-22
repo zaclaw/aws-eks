@@ -23,5 +23,5 @@ output "cluster_name" {
 
 output "cluster_ca_certificate" {
   description = "Cluster CA certificate"
-  value       = module.eks.cluster_ca_certificate
+  value       = module.eks.cluster_certificate_authority_data
 }
