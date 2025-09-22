@@ -20,3 +20,8 @@ output "cluster_name" {
   description = "Kubernetes Cluster Name"
   value       = module.eks.cluster_name
 }
+
+output "cluster_ca_certificate" {
+  description = "Cluster CA certificate"
+  value       = module.eks.cluster_ca_certificate
+}
